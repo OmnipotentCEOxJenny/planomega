@@ -4,6 +4,12 @@ PlanOmega helps your AI assistant turn a goal into a project plan you can actual
 
 ![PlanOmega logo](assets/logo.png)
 
+## Demo
+
+![PlanOmega local terminal demo](demos/planomega.gif)
+
+Local terminal demo recorded Dec 2026; not tested inside the Grok app. Every command in it was really run in this repo on a Linux computer.
+
 ## Project status: done, pending, uncertain
 **Done**
 - 2026-10-22: v1.0.0 built and pushed (v1.0.1: keyword capitalization) to GitHub. Local tests: manifest valid JSON and valid against Cursor's plugin schema, skill and rule front matter valid (`tests/check_frontmatter.py`), and `tests/test_cpm.py` confirms the schedule helper reproduces the PluginPulse v1.1 plan (164 hours, critical path D-F-G-H-I-J-K), passes a hand-checked self-test, and rejects a dependency loop.
